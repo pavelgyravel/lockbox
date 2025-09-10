@@ -18,7 +18,7 @@ require "lockbox/version"
 
 # integrations
 require "lockbox/carrier_wave_extensions" if defined?(CarrierWave)
-require "lockbox/railtie" if defined?(Rails)
+require "lockbox/railtie" if defined?(Rails::VERSION)
 
 if defined?(ActiveSupport::LogSubscriber)
   require "lockbox/log_subscriber"
