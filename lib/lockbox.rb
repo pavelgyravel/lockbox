@@ -89,7 +89,7 @@ end
 
 # integrations
 require_relative "lockbox/carrier_wave_extensions" if defined?(CarrierWave)
-require_relative "lockbox/railtie" if defined?(Rails)
+# require_relative "lockbox/railtie" if defined?(Rails)
 
 if defined?(ActiveSupport::LogSubscriber)
   require_relative "lockbox/log_subscriber"
